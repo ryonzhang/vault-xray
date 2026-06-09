@@ -1,0 +1,15 @@
+{
+  "address": "0xFARMemissionsOnlyExample0000000000000002",
+  "is_proxy": false,
+  "impl_verified": true,
+  "timelock_seconds": null,
+  "external_calls": ["0xcake00000000000000000000000000000000cake"],
+  "events": ["Deposit", "Withdraw", "RewardPaid"],
+  "abi_functions": [
+    {"name": "deposit", "stateMutability": "nonpayable", "onlyOwner": false},
+    {"name": "withdraw", "stateMutability": "nonpayable", "onlyOwner": false},
+    {"name": "getReward", "stateMutability": "nonpayable", "onlyOwner": false},
+    {"name": "upgradeTo", "stateMutability": "nonpayable", "onlyOwner": true},
+    {"name": "setFee", "stateMutability": "nonpayable", "onlyOwner": true}
+  ]
+}

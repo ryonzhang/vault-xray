@@ -1,0 +1,13 @@
+{
+  "address": "0xPROXYunverifiedImplExample00000000000003",
+  "is_proxy": true,
+  "impl_verified": false,
+  "timelock_seconds": null,
+  "external_calls": ["0x10ed43c718714eb63d5aa57b78b54704e256024e"],
+  "events": [],
+  "abi_functions": [
+    {"name": "deposit", "stateMutability": "nonpayable", "onlyOwner": false},
+    {"name": "withdraw", "stateMutability": "nonpayable", "onlyOwner": false},
+    {"name": "upgradeTo", "stateMutability": "nonpayable", "onlyOwner": true}
+  ]
+}
